@@ -21,4 +21,4 @@
 ### Технології
 Vanilla JS (ES6+), HTML5, CSS3. Без зовнішніх бібліотек.
 ### Demo відео
-[Переглянути на Google Drive]https://drive.google.com/file/d/1e8VrdFGGHRuH5kXu6AMA5_ATFolHj5K2/view?usp=drive_link
+[Переглянути на Google Drive]https://drive.google.com/file/d/11FNEhTIjN6FzNJZhB1rKnq-NM-_39rzk/view?usp=sharing
